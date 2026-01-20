@@ -1,0 +1,3 @@
+<p class="text-center">This is footer</p>
+</body>
+</html>
